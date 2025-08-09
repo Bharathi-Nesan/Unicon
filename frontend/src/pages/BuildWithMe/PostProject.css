@@ -1,0 +1,147 @@
+/* Global Styles */
+body, html {
+  background: linear-gradient(to bottom right, #FFDEE9, #B5FFFC);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Container */
+.post-project-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #FFF0F6; /* Soft Pink */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Header */
+.post-project-container h2 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6C63FF; /* Lavender Blue */
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb); /* Blue gradient */
+  border-radius: 10px;
+  margin-bottom: 25px;
+  transition: width 0.3s ease;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 90%;
+  padding: 14px 18px;
+  font-size: 1rem;
+  border-radius: 15px;
+  border: 2px solid #f2f2f2;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.03);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #c1c8ff;
+  box-shadow: 0 0 8px rgba(193, 200, 255, 0.4);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+/* Buttons */
+button[type="submit"],
+button[type="button"] {
+  padding: 12px 28px;
+  margin: 10px 8px 0 0;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover,
+button[type="button"]:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+}
+
+/* Teammate Fields */
+.teammate-field {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.teammate-field input {
+  flex: 1;
+}
+
+/* Error Box */
+.error-messages {
+  background-color: #ffe0e0;
+  padding: 12px 18px;
+  border-radius: 12px;
+  color: #d32f2f;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* Confirmation Details */
+.confirmation-details {
+  background-color: #fffafc;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.02);
+  margin-top: 20px;
+}
+
+.confirmation-details p,
+.confirmation-details li {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  .post-project-container {
+    padding: 20px;
+  }
+
+  .teammate-field {
+    flex-direction: column;
+  }
+}
+
+/* Smooth Fade In */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
